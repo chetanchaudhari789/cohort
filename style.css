@@ -1,0 +1,112 @@
+@font-face {
+  font-family: "cyberpunk";
+  src: url(./CyberwayRiders-lg97d.ttf);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+#box1 {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  background-image: url(./cyberpunk.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+h1 {
+  padding-top: 7px;
+  color: #f6ce0d;
+  text-align: center;
+  font-size: 100px;
+  font-weight: 100px;
+  font-family: cyberpunk;
+  -webkit-text-stroke: 0.3px #2a1103;
+}
+
+h3 {
+  padding-left: 550px;
+  padding-top: 1px;
+  font-family: cyberpunk;
+  text-align: center;
+  font-size: 50px;
+  font-weight: 100px;
+  color: #f6ce0d;
+  -webkit-text-stroke: 0.3px #2a1103;
+}
+
+.btn {
+  margin-left: 900px;
+  margin-top: 20px;
+  padding: 7px 14px;
+  border-radius: 40px;
+  font-size: 20px;
+  background-color: #1b2a2f;
+  font-weight: 100px;
+  color: #fffe98;
+  border-color: #283f67;
+  cursor: pointer;
+  font-family: cyberpunk;
+}
+
+.img {
+  position: absolute;
+  height: 400px;
+  width: 400px;
+  top: 15%;
+  left: 40px;
+}
+
+.parent {
+  position: relative;
+  height: 500px;
+  width: 500px;
+  background-color: transparent;
+}
+img {
+  height: 250px;
+  width: 150px;
+  border-radius: 40px;
+  border: 1px solid #192d30;
+  box-shadow: #192d30 5px 5px 5px;
+}
+
+.img1 {
+  position: absolute;
+  right: 20px;
+}
+
+.img2 {
+  position: absolute;
+  top: 40%;
+  left: 170px;
+}
+.img3 {
+  position: absolute;
+  left: 10px;
+}
+.player {
+  position: absolute;
+  left: 165px;
+  top: 25%;
+  padding: 5px 10px;
+  border-radius: 40px;
+  border-radius: 40px;
+  font-size: 18px;
+  background-color: #1b2a2f;
+  font-weight: 50px;
+  color: #fffe98;
+  border-color: #283f67;
+  cursor: pointer;
+  font-family: cyberpunk;
+}
